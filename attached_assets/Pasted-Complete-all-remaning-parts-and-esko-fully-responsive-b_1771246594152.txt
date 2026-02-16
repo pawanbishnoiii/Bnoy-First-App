@@ -1,0 +1,97 @@
+Complete all remaning parts and esko fully responsive banao or esmeksab kuch complete kro all and create property pages and Build a production-ready hostel & rental booking platform named “Bnoy.in” — a MakeMyTrip-style accommodation marketplace for Students.
+
+Property Types: Boys PG, Girls PG, Co-Living, Hostel, Rooms, Flats, Apartments.
+
+Tech: React + 10+ libraries + ShadCN UI + 21st.dev (5 landing components) + Lenis smooth scroll + motion transitions + mobile-first + SEO optimized pages.
+
+ROLES
+
+Admin
+
+Owner (Lister)
+
+Student/User
+
+AUTH (3 STEP SIGNUP)
+
+Step 1: Google / Apple / Email Step 2: Personal details (name, gender, phone, city) Step 3: Preferences (budget, food, gender preference)
+
+Auto generate personalized recommendation feed.
+
+PROPERTY STRUCTURE (DETAILED REAL WORLD MODEL)
+
+Owner can create property → then create floors → then rooms → then beds
+
+PROPERTY Title, description, tags, rules, food info, security info
+
+FLOORS Floor number, total rooms
+
+ROOM Room type: Single / Double / Triple / Dorm Attached washroom: yes/no AC/Non-AC Balcony Furniture
+
+BED MANAGEMENT Beds per room (1–10) Available beds Price per bed Separate pricing for AC & Non-AC
+
+IMAGE MANAGEMENT
+
+Owner uploads categorized images: Building exterior Rooms Beds Washroom/Bathroom Kitchen/Rasoyi Common area Study area Food Video tour
+
+Auto gallery layout + zoom viewer.
+
+BOOKING TYPES
+
+Instant booking
+
+Approval booking
+
+Pre-booking (COD token amount)
+
+Breakdown: Rent Security fee Electricity Food Water Maintenance
+
+Users can: Visit request Pre-book COD Book instantly Cancel request
+
+FILTER SYSTEM (ADVANCED)
+
+Only boys / only girls / both Beds available today Roommates count AC / Non-AC Attached washroom Food included WiFi / Bed / Fan / Furniture Security deposit range Nearby college Rating Budget slider
+
+OWNER DASHBOARD (FULL CONTROL)
+
+Owner fully manages property page design: Edit sections order Highlight facilities Upload offers banner Change cover layout
+
+Analytics: Views CTR Likes Ratings Bookings Conversion rate Revenue Trending score
+
+Manage: Rooms Beds availability Pricing calendar Offers Photos Pre-booking approvals Visit approvals
+
+USER FEATURES
+
+Personalized home feed Nearby PG suggestions Recently viewed Wishlist Compare properties Chat with owner Visit scheduling Pre-booking COD Booking history Move-in reminders Complaint/help tickets
+
+RATING SYSTEM
+
+After visit or stay: Cleanliness rating Food rating Owner behaviour Location Safety Overall rating
+
+Fake rating detection logic
+
+ADMIN PANEL
+
+Verify owners Approve listings Ban or suspend Refund control Edit any listing Global coupon system Support ticket management Fraud detection (duplicate property detection)
+
+HELP CENTER
+
+Ticket system with priority Chat support Auto responses Owner ↔ user ↔ admin threads
+
+NOTIFICATIONS
+
+Real-time web notifications: Booking Approval Visit accepted Offer alerts Price drop Messages
+
+PAYMENTS
+
+COD pre-booking Online booking fee Security deposit tracking Wallet credits Coupons & referral discounts Refund system
+
+LANDING PAGE (21st.dev)
+
+Hero search Cities showcase Features grid Testimonials Trust badges
+
+SMART LOGIC
+
+Recommend properties based on gender & budget College proximity ranking Trending PG algorithm Inactive listing auto disable Low availability urgency badge
+
+Make scalable architecture, optimized database relations and SEO indexed individual property pages this is fully responsive and dynamic alao modern app cold Bnoy.
